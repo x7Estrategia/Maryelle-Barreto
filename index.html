@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FisioMover - Fisioterapia Infantil Especializada</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Nunito+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nunito Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+        .navy-bar {
+            background-color: #F5E7DF;
+            border-bottom: 2px solid #F8D9D0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .hero-bg {
+            background-image: url('https://i.postimg.cc/1XysjJFc/Chat-GPT-Image-3-de-out-de-2025-11-18-56.png');
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .floating-img {
+            transform: translateY(0);
+            transition: transform 0.5s ease-in-out;
+        }
+        .floating-img:hover {
+            transform: translateY(-15px);
+        }
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        .testimonial-card:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body class="bg-white text-[#6B6B6B]">
+    <!-- Navy Bar -->
+    <header class="fixed top-0 left-0 w-full z-50 navy-bar">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="https://i.postimg.cc/mgr8VB1d/Chat-GPT-Image-3-de-out-de-2025-10-49-09.png" alt="Logo" class="h-12">
+            </div>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#inicio" class="text-[#6B6B6B] hover:text-[#D9C9C0] transition">Início</a>
+                <a href="#quem-sou-eu" class="text-[#6B6B6B] hover:text-[#D9C9C0] transition">Quem Sou Eu</a>
+                <a href="#servicos" class="text-[#6B6B6B] hover:text-[#D9C9C0] transition">Serviços</a>
+                <a href="#diferenciais" class="text-[#6B6B6B] hover:text-[#D9C9C0] transition">Diferenciais</a>
+                <a href="#depoimentos" class="text-[#6B6B6B] hover:text-[#D9C9C0] transition">Depoimentos</a>
+                <a href="#conteudo" class="text-[#6B6B6B] hover:text-[#D9C9C0] transition">Conteúdo Educativo</a>
+                <a href="#galeria" class="text-[#6B6B6B] hover:text-[#D9C9C0] transition">Galeria</a>
+                <a href="#contato" class="text-[#6B6B6B] hover:text-[#D9C9C0] transition">Contato</a>
+            </nav>
+            <div class="flex space-x-4">
+                <a href="https://wa.me/5562991900209" target="_blank" class="text-[#6B6B6B] hover:text-green-600">
+                    <i data-feather="message-circle"></i>
+                </a>
+                <a href="https://instagram.com/fisiomaryelleb" target="_blank" class="text-[#6B6B6B] hover:text-pink-500">
+                    <i data-feather="instagram"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="pt-24 pb-20 hero-bg">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 text-[#6B6B6B]">Fisioterapia Infantil Especializada</h1>
+            <p class="text-xl mb-8 text-[#6B6B6B]">Maryelle Barreto | Estimulação Precoce & Desenvolvimento Infantil</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://wa.me/5562991900209" target="_blank" class="bg-[#F8D9D0] hover:bg-[#D9C9C0] text-[#6B6B6B] font-bold py-3 px-6 rounded-full transition duration-300">Agendar pelo WhatsApp</a>
+                <a href="https://instagram.com/fisiomaryelleb" target="_blank" class="bg-white hover:bg-gray-100 text-[#6B6B6B] font-bold py-3 px-6 rounded-full border border-[#D9C9C0] transition duration-300">Seguir no Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quem Sou Eu -->
+    <section id="quem-sou-eu" class="py-20 bg-[#F5E7DF]">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/3">
+                    <img src="https://i.postimg.cc/3JNvcR9W/Whats-App-Image-2025-10-03-at-10-50-32.jpg" alt="Maryelle Barreto" class="rounded-lg shadow-lg w-full">
+                </div>
+                <div class="md:w-2/3">
+                    <h2 class="text-3xl font-bold mb-6 text-[#6B6B6B]">Quem Sou Eu</h2>
+                    <p class="mb-6 text-lg leading-relaxed">
+                        Sou Maryelle Barreto, fisioterapeuta infantil em Anápolis-GO. Atendo bebês e crianças com foco em estimulação precoce, marcos do desenvolvimento, torcicolo congênito e assimetrias cranianas. Minha abordagem é técnica e acolhedora: cada sessão tem objetivos claros, exercícios lúdicos e orientações precisas para os pais continuarem em casa. Acredito no cuidado humanizado, no respeito ao tempo do bebê e na força da família como parceira ativa do tratamento. O resultado é evolução consistente, mais segurança para os pais e conquistas celebradas com confiança e alegria.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-2">🎓</span>
+                            <span>Formação especializada</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-2">💡</span>
+                            <span>Casos clínicos reais</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-2">❤️</span>
+                            <span>Atendimento humanizado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-[#6B6B6B]">Serviços</h2>
+            
+            <div class="space-y-16">
+                <!-- Estimulação Precoce -->
+                <div class="service-card bg-[#F5E7DF] p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-4 text-[#6B6B6B]">Estimulação Precoce</h3>
+                    <p class="mb-4">
+                        A Estimulação Precoce é indicada para bebês com fatores de risco (prematuridade, internação em UTI, hipotonia/hipertonia, dificuldades de postura ou sucção) e para sinais iniciais de atraso nos marcos. O foco é organizar o sistema neuromotor desde cedo, favorecendo tônus, alinhamento postural, coordenação e resposta sensorial, sempre com atividades seguras, lúdicas e direcionadas à faixa etária.
+                    </p>
+                    <p class="mb-4">
+                        <strong>Como funciona:</strong> começamos com avaliação minuciosa do desenvolvimento, histórico gestacional e rotina familiar. A partir disso, traço metas por etapa e um plano terapêutico individual que inclui manuseios, transições posturais (decúbito → rolar → sentar → engatinhar), estímulos visuais/táteis e treino dirigido com os pais.
+                    </p>
+                    <p class="mb-4">
+                        <strong>Para quem serve:</strong> prematuros, bebês com preferência postural, baixo repertório motor, dificuldades de controle de cabeça ou que "pulam" etapas.
+                    </p>
+                    <p>
+                        <strong>Benefícios esperados:</strong> ganho de repertório motor, melhor controle de tronco, progressos em rolar/sentar/engatinhar, prevenção de assimetrias e muito mais segurança para a família orientar o bebê no dia a dia.
+                    </p>
+                </div>
+
+                <!-- Torcicolo Congênito -->
+                <div class="service-card bg-white border border-[#F8D9D0] p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-4 text-[#6B6B6B]">Tratamento de Torcicolo Congênito</h3>
+                    <p class="mb-4">
+                        O Torcicolo Congênito limita rotação/inclinação do pescoço, podendo gerar preferência postural e impactar simetria craniana e marcos motores. A intervenção precoce muda o jogo.
+                    </p>
+                    <p class="mb-4">
+                        <strong>Abordagem terapêutica:</strong> uso de alongamentos suaves, técnicas manuais, exercícios ativos brincados e posicionamentos terapêuticos durante sono, colo e brincadeiras. Ajustamos tummy time de forma gradual e confortável, e treinamos os pais em posicionamentos corretos (amamentação, colo, cadeirinhas, berço).
+                    </p>
+                    <p>
+                        <strong>Objetivos:</strong> recuperar mobilidade cervical completa, reequilibrar tônus, prevenir/amenizar assimetrias e destravar marcos (rolar, sentar, engatinhar). Com adesão familiar ao plano de casa, a melhora costuma ser rápida e visível, com reavaliações contínuas para manter a curva de progresso.
+                    </p>
+                </div>
+
+                <!-- Assimetrias Cranianas -->
+                <div class="service-card bg-[#F5E7DF] p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-4 text-[#6B6B6B]">Correção de Assimetrias Cranianas – Plagiocefalia e Braquicefalia</h3>
+                    <p class="mb-4">
+                        Assimetrias cranianas decorrem, em geral, de pressão postural prolongada. Quando identificadas cedo, o tratamento é não invasivo e altamente eficaz.
+                    </p>
+                    <p class="mb-4">
+                        <strong>Conduta:</strong> protocolo de posicionamento terapêutico (variação de apoios, controle ambiental, uso inteligente do colo e do berço), estímulos motores que promovam rotação simétrica e tempo de tummy time progressivo e prazeroso. Em casos selecionados e em conjunto com equipe médica, discute-se ortetização (capacete), mas na maioria das situações o protocolo fisioterapêutico bem executado é suficiente.
+                    </p>
+                    <p>
+                        <strong>Resultados esperados:</strong> melhora do contorno craniano, redução de preferências posturais, ganho de qualidade de movimento e desenvolvimento mais harmônico. A família recebe instruções objetivas para executar com confiança em casa.
+                    </p>
+                </div>
+
+                <!-- Marcos do Desenvolvimento -->
+                <div class="service-card bg-white border border-[#F8D9D0] p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-4 text-[#6B6B6B]">Marcos do Desenvolvimento Motor</h3>
+                    <p class="mb-4">
+                        Rolar → sentar → engatinhar → apoiar → andar: cada marco prepara o próximo. Pular etapas pode gerar compensações.
+                    </p>
+                    <p class="mb-4">
+                        <strong>O que fazemos:</strong> avaliação da qualidade do movimento (e não só da idade), identificação de travas, treino de transições posturais com brincadeiras, organização do ambiente (tapetes, alturas, obstáculos seguros) e roteiro prático para os pais seguirem na rotina.
+                    </p>
+                    <p>
+                        <strong>Ganhos para a família:</strong> clareza sobre a fase atual, metas semanais, checklist de exercícios simples e previsibilidade do que esperar em cada etapa. Assim, o bebê progride com segurança e autonomia, e cada conquista é celebrada no tempo certo.
+                    </p>
+                </div>
+
+                <!-- Consultoria para Pais -->
+                <div class="service-card bg-[#F5E7DF] p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-4 text-[#6B6B6B]">Consultoria para Pais</h3>
+                    <p class="mb-4">
+                        A consultoria é um encontro focado em ensinar e empoderar a família.
+                    </p>
+                    <p class="mb-4">
+                        <strong>Temas:</strong> posicionamento no sono/vigília, prevenção de assimetrias, brincadeiras ativas por idade, ergonomia no colo, tempo de telas, sinais de alerta para buscar ajuda e organização do espaço da casa.
+                    </p>
+                    <p class="mb-4">
+                        <strong>Entrega prática:</strong> plano escrito objetivo, checklist doméstico, demonstrações presenciais e (quando aplicável) vídeos curtos de referência.
+                    </p>
+                    <p>
+                        <strong>Resultado:</strong> pais confiantes, rotina consistente de estímulos e evolução mais rápida do bebê nas metas acordadas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vídeo Institucional -->
+    <section class="py-20 bg-[#F5E7DF]">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-[#6B6B6B]">Conheça Meu Trabalho</h2>
+            <div class="max-w-4xl mx-auto bg-white rounded-xl overflow-hidden shadow-lg">
+                <div class="aspect-w-16 aspect-h-9">
+                    <iframe width="100%" height="450" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Vídeo Institucional" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section id="diferenciais" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-[#6B6B6B]">Diferenciais</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-[#F5E7DF] p-6 rounded-xl">
+                    <h3 class="text-xl font-bold mb-3 text-[#6B6B6B]">Atendimento Especializado e Exclusivo</h3>
+                    <p>Cada bebê tem uma história. Por isso, a avaliação é detalhada e o plano é 100% personalizado, com metas por etapa, rotina de casa e reavaliações frequentes. O foco é resultado com segurança, sem atalhos que queimem fases e sem fórmulas genéricas.</p>
+                </div>
+                
+                <div class="bg-white border border-[#F8D9D0] p-6 rounded-xl">
+                    <h3 class="text-xl font-bold mb-3 text-[#6B6B6B]">Ambiente Acolhedor, Lúdico e Seguro</h3>
+                    <p>O espaço foi pensado para reduzir estresse do bebê e engajar pela brincadeira. Tapetes, texturas, alturas e brinquedos são escolhidos para estimular com propósito. Pais acompanham tudo com conforto, tornando a sessão um momento positivo e previsível para toda a família.</p>
+                </div>
+                
+                <div class="bg-[#F5E7DF] p-6 rounded-xl">
+                    <h3 class="text-xl font-bold mb-3 text-[#6B6B6B]">Orientação Completa e Contínua para Pais</h3>
+                    <p>Tratamento que funciona não vive só da sessão. Os pais recebem demonstração prática, material de apoio e metas semanais para integrar o estímulo à rotina. Isso mantém os ganhos entre consultas e acelera a linha de progresso com consistência.</p>
+                </div>
+                
+                <div class="bg-white border border-[#F8D9D0] p-6 rounded-xl">
+                    <h3 class="text-xl font-bold mb-3 text-[#6B6B6B]">Resultados Comprovados e Metodologia Baseada em Evidência</h3>
+                    <p>Protocolos alinhados à literatura e à experiência clínica. Evolução em mobilidade cervical, simetria craniana e marcos motores é acompanhada por indicadores simples e registros fotográficos quando conveniente. O que se promete é avaliado e mensurado.</p>
+                </div>
+                
+                <div class="bg-[#F5E7DF] p-6 rounded-xl md:col-span-2 lg:col-span-1">
+                    <h3 class="text-xl font-bold mb-3 text-[#6B6B6B]">Presencial em Anápolis-GO + Orientação Online</h3>
+                    <p>Flexibilidade para quem está perto ou longe. O modelo híbrido permite avaliar, orientar e acompanhar famílias de outras cidades com qualidade, mantendo diretrizes claras, demonstrações e checagens periódicas por vídeo quando aplicável.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-20 bg-[#F5E7DF]">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-[#6B6B6B]">Depoimentos de Famílias</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Depoimento 1 -->
+                <div class="testimonial-card bg-white p-6 rounded-xl shadow-sm">
+                    <p class="italic mb-4">"Meu filho nasceu prematuro e tinha atraso motor. Com as metas semanais e os exercícios que aprendemos, a evolução foi nítida. Hoje ele rola, engatinha e ensaia os primeiros passos. Nossa família voltou a respirar aliviada."</p>
+                    <p class="font-semibold">– Camila, mãe do Miguel</p>
+                </div>
+                
+                <!-- Depoimento 2 -->
+                <div class="testimonial-card bg-white p-6 rounded-xl shadow-sm">
+                    <p class="italic mb-4">"O torcicolo da minha filha nos assustou. A Maryelle explicou tudo, ajustou nossa rotina e em poucas semanas ela girava o pescoço sem dor. Ver a liberdade dela voltar foi emocionante."</p>
+                    <p class="font-semibold">– Rafael, pai da Helena</p>
+                </div>
+                
+                <!-- Depoimento 3 -->
+                <div class="testimonial-card bg-white p-6 rounded-xl shadow-sm">
+                    <p class="italic mb-4">"Detectamos plagiocefalia cedo. Com posicionamentos e estímulos dirigidos, o formato craniano voltou gradualmente e o desenvolvimento motor destravou. Serei eternamente grata."</p>
+                    <p class="font-semibold">– Juliana, mãe da Laura</p>
+                </div>
+                
+                <!-- Mais depoimentos podem ser adicionados seguindo o mesmo padrão -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Conteúdo Educativo -->
+    <section id="conteudo" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-[#6B6B6B]">Conteúdo Educativo</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-[#F5E7DF] p-6 rounded-xl">
+                    <h3 class="text-xl font-bold mb-3 text-[#6B6B6B]">O que é Plagiocefalia?</h3>
+                    <p>Definição clara, causas mais comuns (pressão postural prolongada), sinais de alerta, janela ideal para intervenção e como posicionar no dia a dia. Passo a passo de tummy time prazeroso e quando considerar avaliação multidisciplinar.</p>
+                </div>
+                
+                <div class="bg-white border border-[#F8D9D0] p-6 rounded-xl">
+                    <h3 class="text-xl font-bold mb-3 text-[#6B6B6B]">A Importância do Rolar</h3>
+                    <p>Por que o rolar organiza tônus e coordenação, prepara para sentar/engatinhar e melhora a percepção corporal. Roteiro de brincadeiras por idade, erros comuns e como tornar a prática divertida.</p>
+                </div>
+                
+                <div class="bg-[#F5E7DF] p-6 rounded-xl">
+                    <h3 class="text-xl font-bold mb-3 text-[#6B6B6B]">Pivoteio do Bebê: Para que Serve e Como Estimular</h3>
+                    <p>Relação entre pivoteio, controle de tronco e exploração do ambiente. Propostas lúdicas, variações de apoio, uso de brinquedos/objetos do lar e segurança durante a prática.</p>
+                </div>
+                
+                <div class="bg-white border border-[#F8D9D0] p-6 rounded-xl">
+                    <h3 class="text-xl font-bold mb-3 text-[#6B6B6B]">Mitos e Verdades sobre Atrasos Motores</h3>
+                    <p>Desconstrução de frases populares; o papel da avaliação especializada, da constância do estímulo e de metas objetivas. Quando procurar ajuda e o que esperar nas primeiras semanas de intervenção.</p>
+                </div>
+                
+                <div class="bg-[#F5E7DF] p-6 rounded-xl md:col-span-2 lg:col-span-1">
+                    <h3 class="text-xl font-bold mb-3 text-[#6B6B6B]">Assimetrias Cranianas: Estética e Função</h3>
+                    <p>Como identificar cedo, impactos no conforto/sono/desenvolvimento, protocolos de posicionamento e estímulo, acompanhamento e expectativas realistas de tempo/resultado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" class="py-20 bg-[#F5E7DF]">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-[#6B6B6B]">Galeria de Fotos</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <img src="https://i.postimg.cc/65qvm3z3/Whats-App-Image-2025-10-03-at-10-50-32-1.jpg" alt="Foto 1" class="rounded-lg shadow-md w-full">
+                <img src="https://i.postimg.cc/3JNvcR9N/Whats-App-Image-2025-10-03-at-10-50-32-2.jpg" alt="Foto 2" class="rounded-lg shadow-md w-full floating-img">
+                <img src="https://i.postimg.cc/9F07nM1f/Whats-App-Image-2025-10-03-at-10-50-32-3.jpg" alt="Foto 3" class="rounded-lg shadow-md w-full">
+                <img src="https://i.postimg.cc/gkjZTJ4P/Whats-App-Image-2025-10-03-at-10-50-32-4.jpg" alt="Foto 4" class="rounded-lg shadow-md w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-8 text-[#6B6B6B]">Agende sua consulta agora mesmo!</h2>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 mb-12">
+                <a href="https://wa.me/5562991900209" target="_blank" class="bg-[#F8D9D0] hover:bg-[#D9C9C0] text-[#6B6B6B] font-bold py-3 px-6 rounded-full transition duration-300">Agendar pelo WhatsApp</a>
+                <a href="https://instagram.com/fisiomaryelleb" target="_blank" class="bg-white hover:bg-gray-100 text-[#6B6B6B] font-bold py-3 px-6 rounded-full border border-[#D9C9C0] transition duration-300">Seguir no Instagram</a>
+            </div>
+            
+            <div class="max-w-4xl mx-auto bg-gray-200 rounded-xl h-64 flex items-center justify-center">
+                <p class="text-[#6B6B6B]">Mapa Embed - Endereço em Anápolis - GO</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-[#F5E7DF] py-10 border-t border-[#F8D9D0]">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <img src="https://i.postimg.cc/mgr8VB1d/Chat-GPT-Image-3-de-out-de-2025-10-49-09.png" alt="Logo" class="h-10 mb-4">
+                    <p class="text-[#6B6B6B]">Transformando desafios em conquistas, um movimento de cada vez.</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="https://wa.me/5562991900209" target="_blank" class="text-[#6B6B6B] hover:text-green-600">
+                        <i data-feather="message-circle"></i>
+                    </a>
+                    <a href="https://instagram.com/fisiomaryelleb" target="_blank" class="text-[#6B6B6B] hover:text-pink-500">
+                        <i data-feather="instagram"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-[#F8D9D0] text-center text-[#6B6B6B]">
+                <p>Site desenvolvido pela X7</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
